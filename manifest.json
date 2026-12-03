@@ -1,0 +1,16 @@
+{
+  "id": "morz-gray-paper",
+  "name": "灰纸",
+  "nameEn": "Gray Paper",
+  "version": "1.1.0",
+  "author": "Morz",
+  "description": "第三方亮色主题：灰纸、透印、宋体；三张纸分别联动冷/暖侧栏与强调色。",
+  "repo": "cumany/morz-gray-paper",
+  "homepage": "https://github.com/cumany/morz-gray-paper",
+  "modes": [
+    "light"
+  ],
+  "preview": "preview.webp",
+  "minAppVersion": "0.3.0",
+  "changelog": "1.1.0：三张新纸面；换纸联动侧栏、标题栏、代码块与强调色；浮动/贴边大纲面板铺纸，激活行中性灰。"
+}

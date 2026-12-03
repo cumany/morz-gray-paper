@@ -1,0 +1,7 @@
+Gray Paper Serif (bundled font)
+
+Derived from LXGW Neo ZhiSong Plus (https://github.com/lxgw/LxgwNeoZhiSong).
+Copyright (c) 2023-2026 LXGW; Information-technology Promotion Agency, Japan (IPA), 2003-2019.
+
+This is a renamed WOFF2 derivative (family name changed to "Gray Paper Serif") and is distributed under the IPA Font License 1.0. See LICENSE-IPA.txt.
+The theme lists the original font names in its stack; if the original font is installed, it is used instead of the bundled derivative. The theme setting can switch to the system Songti.
