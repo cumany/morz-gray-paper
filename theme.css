@@ -446,11 +446,26 @@ body.gray-font-system {
   --write-font: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, "PingFang SC", "Hiragino Sans GB", -apple-system, system-ui, serif;
 }
 
-/* 移动 WebView 的 fixed 背景容易抖，窄屏退回元素内定位。 */
+/* 移动端：标题栏和顶部安全区跟正文同一张纸。app 也铺纸，避免安全区露出一条
+   状态栏纯色；标题栏/编辑区固定定位，纸纹跨过安全区继续连续。侧栏/大纲卡片
+   仍用元素内定位，避免移动 WebView 大面积重绘。 */
 @media (max-width: 700px) {
+  .app {
+    background-color: var(--paper-base) !important;
+    background-image:
+      linear-gradient(
+        color-mix(in srgb, #FFFFFF var(--gray-veil, 62%), transparent),
+        color-mix(in srgb, #FFFFFF var(--gray-veil, 62%), transparent)
+      ),
+      var(--paper-image) !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+  }
   .editor-pane,
   .titlebar,
-  .toolbar-bar.toolbar-top,
+  .toolbar-bar.toolbar-top { background-attachment: fixed !important; }
   .sidebar,
   .right-panel,
   .ty-outline,
