@@ -232,6 +232,9 @@ body.gray-veil-strong { --gray-veil: 32%; }
 #write h1 { font-size: 2.05em; line-height: 1.35; }
 #write h2 { font-size: 1.22em; line-height: 1.55; }
 #write h3 { font-size: 1.05em; }
+#write h4 { font-size: 1em; line-height: 1.65; }
+#write h5 { font-size: 0.94em; line-height: 1.65; }
+#write h6 { font-size: 0.9em; line-height: 1.65; color: color-mix(in srgb, var(--text-color) 78%, transparent); }
 #write a { color: var(--link-color); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--link-color) 36%, transparent); }
 #write a:hover { border-bottom-color: var(--link-color); }
 #write blockquote { color: var(--blockquote-color); border-left: 2px solid var(--blockquote-border); padding-left: 16px; font-style: normal; }
