@@ -446,6 +446,17 @@ body.gray-font-system {
   --write-font: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, "PingFang SC", "Hiragino Sans GB", -apple-system, system-ui, serif;
 }
 
+/* 分屏：两栏共用外层纸面。活动栏不再铺 1.5% 纯色底，标签栏也透出纸面，
+   只保留顶部的强调焦点线；否则一栏是纸、另一栏是灰底。 */
+.editor-groups.is-split .editor-group,
+.editor-groups.is-split .editor-group.is-active {
+  background: transparent !important;
+}
+.editor-groups.is-split .editor-group-tabs,
+.editor-groups.is-split .editor-group.is-active .editor-group-tabs {
+  background-color: transparent !important;
+}
+
 /* 移动端：标题栏和顶部安全区跟正文同一张纸。app 也铺纸，避免安全区露出一条
    状态栏纯色；标题栏/编辑区固定定位，纸纹跨过安全区继续连续。侧栏/大纲卡片
    仍用元素内定位，避免移动 WebView 大面积重绘。 */
